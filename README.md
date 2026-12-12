@@ -38,8 +38,10 @@ emails you automatically:
    Name it something like *Tania 1st Birthday RSVPs*.
 2. In the sheet: **Extensions → Apps Script**.
 3. Delete the sample code and paste in the entire contents of
-   [`rsvp-backend.gs`](rsvp-backend.gs) from this folder. Set `NOTIFY_EMAIL`
-   at the top to whoever should receive the RSVPs.
+   [`rsvp-backend.gs`](rsvp-backend.gs) from this folder. At the top, set
+   `NOTIFY_EMAIL` to whoever should receive the RSVPs and `SHEET_ID` to the
+   long id in your sheet's address. To preview the themed email, choose
+   `sendTestEmail` in the toolbar and click **Run**.
 4. Click **Deploy → New deployment → ⚙️ Select type → Web app**, then set:
    - **Execute as:** Me
    - **Who has access:** Anyone
