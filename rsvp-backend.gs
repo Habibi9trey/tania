@@ -1,5 +1,5 @@
 /**
- * Baby Barry Land — RSVP backend (Google Apps Script)
+ * Tania is One — RSVP backend (Google Apps Script)
  *
  * Receives RSVP form submissions from the website, appends each one
  * as a row in this Google Sheet, and emails you a notification.
@@ -32,7 +32,7 @@ function doPost(e) {
 
   MailApp.sendEmail(
     NOTIFY_EMAIL,
-    '🧸 Baby Shower RSVP — ' + (p.name || 'Someone'),
+    "🧚 Tania's 1st Birthday RSVP — " + (p.name || 'Someone'),
     'A new RSVP just came in!\n\n' +
     'Name: ' + (p.name || '—') + '\n' +
     'Attending: ' + (p.attending || '—') + '\n' +
