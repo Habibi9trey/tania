@@ -69,7 +69,7 @@ the sheet and an email arrives.
 All content is plain text inside `index.html`:
 
 - **Date / time / venue** — search for `February 6` and `The Courtyard`.
-  Remove the `venue to be confirmed` line once the venue is final, and keep
+  The map link sits right under the venue (search for `open in maps`). Keep
   `PARTY_TIME` (near the bottom) in step so the countdown stays right.
 - **Names & wording** — search for `Tania` / `little fairy`.
 - **RSVP fallback email** — search for `RSVP_FALLBACK_EMAIL`.
